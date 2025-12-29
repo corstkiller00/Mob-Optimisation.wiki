@@ -6,36 +6,29 @@ Many servers disable mob AI to reduce lag — but this also prevents essential v
 When AI is disabled, many mobs stop performing their natural “restock” actions.
 Mob Optimisation restores these behaviours safely and efficiently:
 
-✔ Sheep
+Sheep:
 Regrow wool after being sheared
 
-Works even if AI is disabled
-
-No pathfinding or movement required
-
-✔ Villagers
+Villagers:
 Restock trades
 
-Behave like normal villagers without the CPU cost of full AI
+Bees:
+Produce honey and refill their "home" beehive.
 
-✔ Bees
-Produce honey
-
-Fill hives/nests
-
-Continue their natural cycle without flying or pathfinding
 
 Each behaviour is handled by a low‑impact scheduled task, not by re‑enabling AI.
 
+The plugin includes a simple but powerful configuration file that lets you control:
+
+Which mob types have restocking enabled:
 
 
-The plugin includes a simple but powerful config.yml that lets you control:
 
-Which mob types have restocking enabled
+How often each mob type restocks (in seconds):
 
-How often each mob type restocks (in seconds)
 
-A per‑mob delay offset so cycles don’t all fire at once
+
+A per‑mob delay offset so cycles don’t all fire at once (in seconds):
 
 
 Mob Optimisation works alongside:
@@ -44,8 +37,8 @@ Paper’s built‑in AI toggles
 
 Purpur’s AI‑freezing features
 
-Plugins that disable AI (e.g., FarmControl, MobFarmManager, etc.)
+Plugins that disable AI (e.g., FarmControl)
 
 Any plugin that prevents mob movement or pathfinding
 
-No conflicts, no overrides — just restored behaviour.
+No conflicts, no overrides. Just restored behaviour.
