@@ -22,14 +22,15 @@ The plugin includes a simple but powerful configuration file that lets you contr
 
 Which mob types have restocking enabled:
 
-
+<img width="210" height="87" alt="Screenshot 2025-12-30 at 00 17 53" src="https://github.com/user-attachments/assets/86bf9219-6ef1-450e-8d0a-8221ea2f1901" />
 
 How often each mob type restocks (in seconds):
 
-
+<img width="175" height="86" alt="Screenshot 2025-12-30 at 00 17 59" src="https://github.com/user-attachments/assets/a7c9b6cf-c254-41d7-bf31-82c87bfb5dcf" />
 
 A per‑mob delay offset so cycles don’t all fire at once (in seconds):
 
+<img width="144" height="89" alt="Screenshot 2025-12-30 at 00 18 06" src="https://github.com/user-attachments/assets/47156a2e-0ef4-4acc-9b5d-d7c1405f834e" />
 
 Mob Optimisation works alongside:
 
